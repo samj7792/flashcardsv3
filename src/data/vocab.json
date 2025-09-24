@@ -1,0 +1,42 @@
+[
+  {
+    "type": "noun",
+    "word": "Tisch",
+    "article": "der",
+    "plural": "Tische",
+    "translation": "table",
+    "examples": [
+      "Der Tisch ist groß.",
+      "Die Tische sind alt."
+    ]
+  },
+  {
+    "type": "verb",
+    "word": "gehen",
+    "translation": "to go",
+    "conjugations": {
+      "ich": "gehe",
+      "du": "gehst",
+      "er/sie/es": "geht",
+      "wir": "gehen",
+      "ihr": "geht",
+      "sie/Sie": "gehen"
+    },
+    "examples": [
+      "Ich gehe nach Hause.",
+      "Wir gehen in die Schule."
+    ]
+  },
+  {
+    "type": "adjective",
+    "word": "klein",
+    "translation": "small",
+    "comparative": "kleiner",
+    "superlative": "am kleinsten",
+    "examples": [
+      "der kleine Hund",
+      "die kleine Katze",
+      "das kleine Kind"
+    ]
+  }
+]
